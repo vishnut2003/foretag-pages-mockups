@@ -787,4 +787,5 @@ a.cway:hover{box-shadow:var(--shadow-hover);border-color:transparent}
 /* List resets for ordered lists used as components */
 ol.steps,ol.tline{list-style:none;padding-left:0;margin-bottom:0}
 .spec-wrap+.spec-wrap{margin-top:24px}
+.spec-grid>.spec-wrap{margin-top:0}
 .sgroup-body>p{font-size:15px;color:var(--muted)}
