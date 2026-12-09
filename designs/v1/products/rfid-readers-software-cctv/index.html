@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../styles.css">
 </head>
-<body data-root="../../" data-nav="products">
+<body data-root="../../" data-nav="products" data-enq="Readers, Software &amp; CCTV">
 
 <!-- chrome:top -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -385,41 +385,17 @@
 <!-- ============ Quote ============ -->
 <section class="band grey" id="quote">
   <div class="wrap">
-    <div class="quote">
-      <div class="qside">
-        <svg class="wm" aria-hidden="true"><use href="#sig-big"/></svg>
+    <div class="cta-band">
+      <svg class="wm" aria-hidden="true"><use href="#sig-big"/></svg>
+      <div>
         <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>Get a quote</span>
         <h2 class="h2">Price your readers, software and CCTV</h2>
         <p class="lead">Tell us the site, what you want to track and how many read points you need. We'll reply with a reader plan and a price.</p>
-        <div class="qcontact">
-          <a href="tel:+919310417739"><span class="ci"><svg class="ico"><use href="#i-phone"/></svg></span><span><small>Call us</small><b>+91 93104 17739</b></span></a>
-          <a href="mailto:info@4tag.co.in"><span class="ci"><svg class="ico"><use href="#i-mail"/></svg></span><span><small>Email</small><b>info@4tag.co.in</b></span></a>
-          <div><span class="ci"><svg class="ico"><use href="#i-pin"/></svg></span><span><small>Office</small><b>House No 17, Govind Khaware Lane, B. Deoghar, Jharkhand 814112</b></span></div>
-        </div>
-        <div class="qpromise">
-          <span><svg class="ico"><use href="#i-check"/></svg>Site survey</span>
-          <span><svg class="ico"><use href="#i-check"/></svg>Installation</span>
-          <span><svg class="ico"><use href="#i-check"/></svg>AMC support</span>
-        </div>
       </div>
-      <div class="qform">
-        <form class="qf" novalidate>
-          <h3>Request a quote</h3>
-          <p>We'll send the datasheet along with your quote.</p>
-          <div class="fgrid">
-            <div class="field"><label for="q-name">Name <i>*</i></label><input id="q-name" name="name" autocomplete="name" required></div>
-            <div class="field"><label for="q-company">Company</label><input id="q-company" name="company" autocomplete="organization"></div>
-            <div class="field"><label for="q-mobile">Mobile <i>*</i></label><input id="q-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" required></div>
-            <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
-            <div class="field full"><label for="q-product">Product interested in</label>
-              <select id="q-product" name="product">
-                <optgroup label="Products"><option>RFID Inlays &amp; Labels</option><option>Windshield &amp; Vehicle Tags</option><option>RFID Laundry Tags</option><option>RFID Jewellery Tags</option><option>Industrial RFID Tags</option><option>RFID Wristbands</option><option selected>Readers, Software &amp; CCTV</option></optgroup><optgroup label="Solutions"><option>Vehicle tracking &amp; parking</option><option>Laundry management</option><option>Warehouse, asset &amp; inventory</option><option>Jewellery &amp; retail</option><option>Hospital &amp; event management</option><option>Campus, employee &amp; security</option><option>Logistics, plant automation &amp; solar</option></optgroup><optgroup label="Consultancy"><option>Smart city / Safe city</option><option>Waste management</option><option>Industry 4.0 / IoT</option><option>Project management</option><option>Something else</option></optgroup>
-              </select></div>
-            <div class="field full"><label for="q-msg">Message</label><textarea id="q-msg" name="message" placeholder="Reader type, number of read points or cameras, site and timeline"></textarea></div>
-          </div>
-          <button class="btn btn-primary" type="submit">Get My Quote <svg class="ico"><use href="#i-arrow"/></svg></button>
-          <p class="fnote">Your details are only used to reply to this enquiry.</p>
-        </form>
+      <div class="cta-acts">
+        <a class="btn btn-primary" href="#quote">Get a Quote <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-wa" href="https://wa.me/919310417739?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20RFID%20readers" target="_blank" rel="noopener"><svg class="ico" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg>Chat on WhatsApp</a>
+        <p class="cta-call">or call <a href="tel:+919310417739">+91 93104 17739</a></p>
       </div>
     </div>
   </div>
@@ -474,6 +450,48 @@
       <p><b data-dl-doc>Foretag product catalogue</b> (PDF). Need help choosing? An RFID specialist is a message away.</p>
       <a class="btn btn-wa" href="https://wa.me/919310417739" target="_blank" rel="noopener"><svg class="ico" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg>Chat on WhatsApp</a>
     </div>
+  </div>
+</dialog>
+<dialog class="dlg enq" id="enq" aria-labelledby="enq-title">
+  <div class="enq-in">
+    <div class="enq-main">
+      <button class="x" type="button" data-close aria-label="Close"><svg class="ico"><use href="#i-x"/></svg></button>
+      <form class="qf" novalidate>
+        <div class="enq-head">
+          <span class="enq-chip"><svg class="ico"><use href="#i-clock"/></svg>Takes under a minute</span>
+          <h2 id="enq-title" data-enq-title>Get a Quote</h2>
+          <p class="lead" data-enq-sub>Share a few details and an RFID specialist will get back to you with the right tags, hardware and a price.</p>
+        </div>
+        <div class="fgrid">
+          <div class="field"><label for="enq-name">Name <i>*</i></label><div class="ctl"><svg class="ico"><use href="#i-users"/></svg><input id="enq-name" name="name" autocomplete="name" placeholder="Your full name" required></div></div>
+          <div class="field"><label for="enq-company">Company / organisation</label><div class="ctl"><svg class="ico"><use href="#i-city"/></svg><input id="enq-company" name="company" autocomplete="organization" placeholder="Company name"></div></div>
+          <div class="field"><label for="enq-mobile">Mobile <i>*</i></label><div class="ctl tel"><span class="cc" aria-hidden="true">+91</span><input id="enq-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="98765 43210" required></div></div>
+          <div class="field"><label for="enq-email">Email</label><div class="ctl"><svg class="ico"><use href="#i-mail"/></svg><input id="enq-email" name="email" type="email" autocomplete="email" placeholder="you@company.com"></div></div>
+          <div class="field full q-only"><label for="enq-product">Product interested in</label><div class="ctl sel"><svg class="ico"><use href="#i-tag"/></svg><select id="enq-product" name="product"><option value="">Select a product or solution</option><optgroup label="Products"><option>RFID Inlays &amp; Labels</option><option>Windshield &amp; Vehicle Tags</option><option>RFID Laundry Tags</option><option>RFID Jewellery Tags</option><option>Industrial RFID Tags</option><option>RFID Wristbands</option><option>Readers, Software &amp; CCTV</option></optgroup><optgroup label="Solutions"><option>Vehicle tracking &amp; parking</option><option>Laundry management</option><option>Warehouse, asset &amp; inventory</option><option>Jewellery &amp; retail</option><option>Hospital &amp; event management</option><option>Campus, employee &amp; security</option><option>Logistics, plant automation &amp; solar</option></optgroup><optgroup label="Consultancy"><option>Smart city / Safe city</option><option>Waste management</option><option>Industry 4.0 / IoT</option><option>Project management</option><option>Something else</option></optgroup></select></div></div>
+          <div class="field c-only"><label for="enq-type">Organisation type</label><div class="ctl sel"><svg class="ico"><use href="#i-city"/></svg><select id="enq-type" name="org_type"><option>Municipal body</option><option>Smart city SPV</option><option>PSU / government department</option><option>Factory / industrial unit</option><option>Campus / township</option><option>Other</option></select></div></div>
+          <div class="field c-only"><label for="enq-area">Project area</label><div class="ctl sel"><svg class="ico"><use href="#i-target"/></svg><select id="enq-area" name="area"><option>Smart city</option><option>Safe city</option><option>Waste management</option><option>Industry 4.0</option><option>IoT solutions</option><option>Project management</option></select></div></div>
+          <div class="field full c-only"><label for="enq-time">Timeline</label><div class="ctl sel"><svg class="ico"><use href="#i-calendar"/></svg><select id="enq-time" name="timeline"><option>Planning stage / DPR</option><option>Tender in the next 3 months</option><option>Ready to start</option><option>Existing project needs support</option></select></div></div>
+          <div class="field full"><label for="enq-msg">Message</label><div class="ctl area"><svg class="ico"><use href="#i-clipboard"/></svg><textarea id="enq-msg" name="message" placeholder="Quantity, use and location"></textarea></div></div>
+        </div>
+        <button class="btn btn-primary" type="submit"><span data-enq-send>Send Enquiry</span> <svg class="ico"><use href="#i-arrow"/></svg></button>
+        <p class="fnote"><svg class="ico"><use href="#i-lock"/></svg>Your details are only used to reply to this enquiry.</p>
+      </form>
+    </div>
+    <aside class="enq-side" aria-label="Other ways to reach us">
+      <svg class="wm" aria-hidden="true"><use href="#sig-big"/></svg>
+      <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>Talk to an RFID specialist</span>
+      <h3>One team for tags, readers, software and support</h3>
+      <ul>
+        <li><svg class="ico"><use href="#i-check"/></svg>Reply within one working day</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Free site survey and sample testing</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Pan-India supply and installation</li>
+      </ul>
+      <div class="enq-reach">
+        <a href="tel:+919310417739"><span class="ci"><svg class="ico"><use href="#i-phone"/></svg></span><span><small>Call us</small>+91 93104 17739</span></a>
+        <a href="https://wa.me/919310417739" target="_blank" rel="noopener"><span class="ci"><svg class="ico" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg></span><span><small>WhatsApp</small>Chat with us</span></a>
+        <a class="em" href="mailto:info@4tag.co.in"><span class="ci"><svg class="ico"><use href="#i-mail"/></svg></span><span><small>Email</small>info@4tag.co.in</span></a>
+      </div>
+    </aside>
   </div>
 </dialog>
 

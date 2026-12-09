@@ -129,4 +129,44 @@
     dlg.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => dlg.close()));
     dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
   }
+
+  /* Enquiry popup: every "#quote" link (header, mobile bar, hero, end-of-page band) opens it.
+     data-enq="consult" switches to the consultation fields. The page's product or area
+     comes from <body data-enq / data-enq-area>. Submit uses the form.qf handler above. */
+  const enq = document.getElementById('enq');
+  if (enq && typeof enq.showModal === 'function') {
+    const form = enq.querySelector('form');
+    const title = enq.querySelector('[data-enq-title]');
+    const sub = enq.querySelector('[data-enq-sub]');
+    const send = enq.querySelector('[data-enq-send]');
+    const subDefault = sub.textContent;
+    const pick = (name, text) => {
+      const sel = form.elements[name];
+      const opt = text && [...sel.options].find((o) => o.text === text);
+      if (opt) sel.value = opt.value;
+    };
+    document.querySelectorAll('a[href$="#quote"]').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const consult = a.dataset.enq === 'consult';
+      form.reset();
+      form.querySelectorAll('[required]').forEach((f) => { f.style.borderColor = ''; });
+      enq.classList.toggle('is-consult', consult);
+      title.textContent = a.dataset.enqTitle || a.textContent.trim();
+      const lead = document.querySelector('#quote .lead');
+      sub.textContent = lead ? lead.textContent.trim() : subDefault;
+      send.textContent = consult ? 'Book My Consultation' : 'Send Enquiry';
+      pick('product', document.body.dataset.enq);
+      pick('area', document.body.dataset.enqArea);
+      closeMenu();
+      /* showModal() focuses the close button while the sheet is still sliding in from
+         below, which would scroll the page; keep the page where it was */
+      const y = window.scrollY;
+      enq.showModal();
+      window.scrollTo({ top: y, behavior: 'instant' });
+      enq.querySelectorAll('.enq-in, .enq-main').forEach((el) => { el.scrollTop = 0; });
+      if (matchMedia('(hover: hover)').matches) form.elements.namedItem('name').focus({ preventScroll: true });
+    }));
+    enq.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => enq.close()));
+    enq.addEventListener('click', (e) => { if (e.target === enq) enq.close(); });
+  }
 }
