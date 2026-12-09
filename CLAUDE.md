@@ -68,9 +68,10 @@ Section-by-section content for Home and for each template (product, solution, co
 
 ## Content rules
 
-- **Do not invent facts.** No made-up client names or logos, project numbers, certifications, years in business or testimonials. Use clearly marked placeholders (e.g. "Client logo", "[XX]+ projects delivered") and list them in the handover note as items needed from Foretag.
-- **Specs** come from the Foretag company profile, which is dated May 2021 and is not in this folder yet. Where a spec is not available, use a placeholder rather than a guess. All specs and claims must be confirmed by the Foretag team before launch.
-- **Images:** stock or render images are fine for mockups, but label them as placeholders until the client supplies product photos. Never present a stock photo as a real Foretag product or installation.
+- **No placeholder look on the page.** Where a detail is unknown (years in business, project counts, address, client logos, specs), show a realistic demo value so the mockup looks finished. No "XX", "To confirm" badges or "Client logo" boxes. Client logos use generic sector marks (e.g. "Municipal Corporation"), never real or invented company names. No testimonials or certifications unless Foretag supplies them.
+- **Record every demo value** in that version's `README.md` under "Demo values to replace", with where it appears and what should replace it. Real details the client has confirmed go under "Contact details used" (e.g. phone +91 99108 31371).
+- **Specs** come from the Foretag company profile, which is dated May 2021 and is not in this folder yet. All specs and claims must be confirmed by the Foretag team before launch.
+- **Images:** stock or render images are fine for mockups. List them in the README as stock to be replaced; don't label them on the page.
 - **Copy:** plain, specific B2B language written around how Indian buyers search (e.g. "RFID windshield tag for parking", "RFID laundry tag supplier"). Each page gets a clear H1 and question-style FAQ blocks, since SEO and AI-search readiness is part of the brief.
 
 ## Still needed from Foretag
