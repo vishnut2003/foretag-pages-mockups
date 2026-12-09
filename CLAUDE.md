@@ -18,7 +18,7 @@ Source of truth for scope, content and style: [project-details/Foretag-InfoTech-
 2. **Week 2:** Inner page templates → client approval: product page, solution page, consultancy page, plus overview, About, Industries and Contact.
 3. The contract includes **2 rounds of design changes**. Track each round (see "Revisions" below). Extra rounds or new pages are quoted separately, so flag any request that goes beyond the 27 pages or past round 2 instead of quietly doing it.
 
-Pages that share a template (e.g. the 7 product pages) are approved as one template plus its real content. Mock up one page fully per template first, and the rest only once that template is approved.
+Pages that share a template (e.g. the 7 product pages) are approved as one template plus its real content. At the user's request (9 Dec 2026), v1 contains every page at once rather than one page per template; feedback on a template applies to all its sibling pages.
 
 ## Design system (from the proposal; do not change without client sign-off)
 
@@ -87,7 +87,10 @@ High-resolution logo (AI/SVG/PNG), product photos, updated specs and new product
   designs/
     v1/                     everything for version 1 lives here, and only here
       index.html            the home page (page 1)
-      NN-page-slug.html     every other page, numbered as above (05-rfid-windshield-vehicle-tags.html)
+      <section>/<slug>/index.html   every other page in its own folder, nested like the live URLs:
+                            about/index.html, products/index.html, products/rfid-windshield-vehicle-tags/index.html,
+                            solutions/vehicle-tracking-parking/index.html, consultancy/smart-city/index.html,
+                            industries/, contact/, privacy-policy/, terms-of-use/, thank-you/ (404.html stays at the root)
       styles.css            shared stylesheet with the design tokens
       main.js               shared behaviour (header, menus, FAQ, form)
       assets/               images, icons, fonts used by v1
@@ -96,6 +99,8 @@ High-resolution logo (AI/SVG/PNG), product photos, updated specs and new product
   ```
   - Every file belonging to a version (HTML, CSS, assets, exports, notes, feedback) goes inside that version's folder. Nothing version-specific at the root of `designs/` or the project.
   - Each version is self-contained: no links or asset paths pointing into another version's folder.
+  - All paths are relative (`../../styles.css`) and internal links end in `index.html`, so pages work when opened straight from disk.
+  - Header, menus, icon sprite, footer and floating buttons are shared "chrome": every page holds them between `<!-- chrome:top -->` / `<!-- chrome:bottom -->` markers, kept identical across pages. Change them on one page, then copy the block to all pages (a sync script does this), never edit one page's copy alone.
   - Never edit a version after it has been sent to the client. Start the next version by copying the whole folder (e.g. `designs/v1/` → `designs/v2/`) and make the changes there.
 - **Revisions:** in each version's `feedback.md`, record the client's feedback, its date and what changed in the next version, so the count of design rounds stays clear.
 - **Before sending anything to the client,** check: mobile and desktop widths, brand colours and fonts, menu and footer match across pages, no lorem ipsum left where real content exists, placeholders clearly labelled, and every CTA (Get a Quote, WhatsApp, Datasheet) present where the proposal says it should be.

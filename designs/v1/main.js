@@ -1,12 +1,15 @@
-/* Foretag InfoTech mockup v1: shared page behaviour (no dependencies) */
+/* Foretag InfoTech mockup v1: shared page behaviour for every page (no dependencies) */
 {
   const hdr = document.getElementById('hdr');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Header: transparent over the hero, solid white once the page scrolls */
-  const onScroll = () => hdr.classList.toggle('solid', window.scrollY > 60);
-  onScroll();
-  window.addEventListener('scroll', onScroll, { passive: true });
+  /* Header: on the home page it sits over the hero and turns solid on scroll.
+     Inner pages load with a solid, sticky header, so nothing to do there. */
+  if (hdr && hdr.classList.contains('over')) {
+    const onScroll = () => hdr.classList.toggle('solid', window.scrollY > 60);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
 
   /* Desktop dropdowns: click/tap toggles (hover and focus handled in CSS) */
   const items = document.querySelectorAll('.nav > li');
@@ -28,21 +31,23 @@
     });
   });
   document.addEventListener('click', () => closeAll());
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeAll(); closeMenu(); } });
 
   /* Mobile menu */
   const mnav = document.getElementById('mnav');
   const burger = document.getElementById('burger');
   const openMenu = () => { mnav.classList.add('open'); burger.setAttribute('aria-expanded', 'true'); document.body.style.overflow = 'hidden'; };
-  function closeMenu() { mnav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; }
-  burger.addEventListener('click', openMenu);
-  document.getElementById('mclose').addEventListener('click', closeMenu);
-  mnav.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
+  const closeMenu = () => { if (!mnav) return; mnav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); document.body.style.overflow = ''; };
+  if (mnav && burger) {
+    burger.addEventListener('click', openMenu);
+    document.getElementById('mclose').addEventListener('click', closeMenu);
+    mnav.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
+  }
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeAll(); closeMenu(); } });
 
-  /* FAQ: keep one answer open at a time */
-  const qas = document.querySelectorAll('.qa');
-  qas.forEach((d) => d.addEventListener('toggle', () => {
-    if (d.open) qas.forEach((o) => { if (o !== d) o.open = false; });
+  /* FAQ: keep one answer open at a time within each list */
+  document.querySelectorAll('.qa').forEach((d) => d.addEventListener('toggle', () => {
+    if (!d.open) return;
+    d.parentElement.querySelectorAll(':scope > .qa').forEach((o) => { if (o !== d) o.open = false; });
   }));
 
   /* Count-up on known figures (text already shows the final value) */
@@ -71,16 +76,57 @@
   const vid = document.querySelector('.hero video');
   if (vid && reduce) { vid.pause(); vid.removeAttribute('autoplay'); }
 
-  /* Quote form: mockup only, no data is sent */
-  const box = document.getElementById('qform');
-  const form = document.getElementById('quoteForm');
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
+  /* Required-field check shared by every mockup form */
+  const valid = (form) => {
     const req = [...form.querySelectorAll('[required]')];
     const missing = req.filter((f) => !f.value.trim());
     req.forEach((f) => { f.style.borderColor = missing.includes(f) ? '#DC2626' : ''; });
-    if (missing.length) { missing[0].focus(); return; }
-    box.classList.add('sent');
+    if (missing.length) { missing[0].focus(); return false; }
+    return true;
+  };
+
+  /* Quote / enquiry / consultation forms: mockup only, nothing is sent.
+     A valid form goes to the thank-you page, as the live site will. */
+  document.querySelectorAll('form.qf').forEach((form) => {
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (valid(form)) window.location.href = (document.body.dataset.root || './') + 'thank-you/index.html';
+    });
   });
-  document.getElementById('qreset').addEventListener('click', () => { form.reset(); box.classList.remove('sent'); });
+
+  /* Product gallery: thumbnails swap the main photo */
+  document.querySelectorAll('.gallery').forEach((g) => {
+    const main = g.querySelector('.g-main img');
+    const thumbs = g.querySelectorAll('.g-thumbs button');
+    thumbs.forEach((b) => b.addEventListener('click', () => {
+      const img = b.querySelector('img');
+      main.src = img.src;
+      main.alt = img.alt;
+      thumbs.forEach((t) => t.setAttribute('aria-current', String(t === b)));
+    }));
+  });
+
+  /* Datasheet / catalogue download: asks for contact details first (lead capture) */
+  const dlg = document.getElementById('dl');
+  if (dlg && typeof dlg.showModal === 'function') {
+    const title = dlg.querySelector('[data-dl-title]');
+    const doc = dlg.querySelector('[data-dl-doc]');
+    const form = dlg.querySelector('form');
+    document.querySelectorAll('[data-dl]').forEach((b) => b.addEventListener('click', (e) => {
+      e.preventDefault();
+      const name = b.dataset.dl || 'Foretag product catalogue';
+      title.textContent = 'Download ' + name;
+      doc.textContent = name;
+      dlg.classList.remove('sent');
+      form.reset();
+      closeMenu();
+      dlg.showModal();
+    }));
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (valid(form)) dlg.classList.add('sent');
+    });
+    dlg.querySelectorAll('[data-close]').forEach((b) => b.addEventListener('click', () => dlg.close()));
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  }
 }
