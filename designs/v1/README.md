@@ -48,13 +48,14 @@ product = page 5, solution = page 12, consultancy = page 20.
 - `assets/img/`: Pexels stock photos, cropped and compressed (`x-*.jpg` were added for the inner pages)
 
 ## Contact details used
-- Phone / WhatsApp: +91 99108 31371 (top bar, quote panels, contact page, footer; Call and WhatsApp buttons link to it)
+- Phone / WhatsApp: +91 93104 17739 (top bar, quote panels, contact page, footer; Call and WhatsApp buttons link to it). From the Foretag product PDF, adopted 9 Dec 2026 (replaces +91 99108 31371).
 - Email: info@4tag.co.in
 - Office address: House No 17, Govind Khaware Lane, B. Deoghar, Jharkhand 814112, India (footer, quote panels, contact page, privacy and terms). From the Foretag product PDF (company profile).
 - Incorporated 28 September 2020 (Home and About stats, About milestones). From the go-live sheet reply, 9 Dec 2026.
 - Product specs (frequency, protocol, read range, sizes, material, mounting, applications) for inlays and labels, windshield, wire laundry, jewellery label and hard, tyre, pallet/crate, solar and laptop tags: from the Foretag product PDF. Rows the PDF does not cover are still demo values (see below).
 
 ## Decisions
+- Woven textile laundry tag and headlamp / anti-metal vehicle tag removed (9 Dec 2026): neither is in the Foretag product PDF or the proposal.
 - Home page client strip shows generic sector marks (Municipal Corporation, Smart City SPV, Logistics Park, City Hospital, Steel Plant, Retail Chain, Gold Jewellers, Central Warehousing), not client logos. Decided 9 Dec 2026; we are not asking Foretag for logos.
 - Consultancy pages have no project-experience section (removed 9 Dec 2026).
 
@@ -66,7 +67,7 @@ Made-up values so the mockups look finished. Confirm or replace each one with Fo
 | Home, About | Trust panel / stats band | 11 industries served (replaces project count: Foretag keeps no project record) | Confirm the count |
 | All pages | Footer map, contact page map | Google Map of Deoghar town | Map pinned to the office |
 | All pages | FAQ answers | Drafted from the proposal | Answers confirmed by Foretag |
-| Windshield & Vehicle Tags | Spec tables | Windshield tag: 110×30 mm size, memory, tamper-evident, temperature, printing. Whole headlamp / anti-metal tag (not in the PDF) | Confirm, or remove the headlamp tag |
+| Windshield & Vehicle Tags | Spec table | 110×30 mm size, memory, tamper-evident, temperature, printing | Confirm |
 | Windshield & Vehicle Tags | FAQ | MOQ 500 standard / 1,000 custom | Real MOQ |
 | Vehicle Tracking & Parking | Hero stats, FAQs | Gate opens in under 2 s; 3–5 days per gate, 2–4 weeks for large sites | Confirmed figures |
 | Waste Management | Hero stats | Daily ward-wise reports | Confirm reporting frequency |
@@ -100,8 +101,8 @@ Made-up values so the mockups look finished. Confirm or replace each one with Fo
 | All consultancy pages | Booking form side panel | Free first meeting; vendor-neutral advice; Pan-India; reply within one working day | Confirm with Foretag |
 | RFID Inlays & Labels | Spec tables, sizes table | Chip options, memory, NFC, temperatures, data retention, printing, roll supply; read range per size in the sizes table (sizes are real) | Confirm |
 | RFID Inlays & Labels | FAQ | MOQ 1,000 standard / 5,000 custom | Real MOQ |
-| RFID Laundry Tags | Key specs, two spec tables | Silicone tag: 200+ washes, 90 °C wash / 180 °C ironing, 60 bar, 55×12×1.8 mm, chemicals. Whole woven textile tag (not in the PDF) | Confirm, or remove the woven tag |
-| RFID Laundry Tags | FAQ | 200–300 pieces counted in under a minute; MOQ 1,000 / 5,000 | Real figures |
+| RFID Laundry Tags | Key specs, spec table | 200+ washes, 90 °C wash / 120 °C drying / 180 °C ironing, 60 bar, 55×12×1.8 mm, chemicals | Confirm |
+| RFID Laundry Tags | FAQ | 200+ washes; 200–300 pieces counted in under a minute; MOQ 1,000 / 5,000 | Real figures |
 | RFID Jewellery Tags | Key specs, two spec tables | 1,000 pieces counted in about 2 minutes; sizes 72×12 / 60×24 mm and 38×22×5 mm (PDF says "variable"); memory, temperatures, printing | Real sizes and figures |
 | RFID Jewellery Tags | FAQ | Label tags from 1,000 pieces | Real MOQ |
 | Industrial RFID Tags | 4 spec tables | Tyre format and temperature; pallet IP68 and temperature; solar data fields, 25-year life, temperature; IT asset tamper-evident face and printing | Confirm; current MNRE data fields |
