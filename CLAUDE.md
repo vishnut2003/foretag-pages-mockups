@@ -68,7 +68,7 @@ Section-by-section content for Home and for each template (product, solution, co
 
 ## Content rules
 
-- **No placeholder look on the page.** Where a detail is unknown (years in business, project counts, address, client logos, specs), show a realistic demo value so the mockup looks finished. No "XX", "To confirm" badges or "Client logo" boxes. Client logos use generic sector marks (e.g. "Municipal Corporation"), never real or invented company names. No testimonials or certifications unless Foretag supplies them.
+- **No placeholder look on the page.** Where a detail is unknown (years in business, project counts, address, client logos, specs), show a realistic demo value so the mockup looks finished. No "XX", "To confirm" badges or "Client logo" boxes. Client logos use generic sector marks (e.g. "Municipal Corporation"), never real or invented company names. Decided 9 Dec 2026: keep the sector marks for launch and do not ask Foretag for client logos; consultancy pages carry no project-experience section. No testimonials or certifications unless Foretag supplies them.
 - **Record every demo value** in that version's `README.md` under "Demo values to replace", with where it appears and what should replace it. Real details the client has confirmed go under "Contact details used" (e.g. phone +91 99108 31371).
 - **Specs** come from the Foretag company profile, which is dated May 2021 and is not in this folder yet. All specs and claims must be confirmed by the Foretag team before launch.
 - **Images:** stock or render images are fine for mockups. List them in the README as stock to be replaced; don't label them on the page.
@@ -76,7 +76,7 @@ Section-by-section content for Home and for each template (product, solution, co
 
 ## Still needed from Foretag
 
-High-resolution logo (AI/SVG/PNG), product photos, updated specs and new products since 2021, client logos with permission to show them, project highlights, certifications, and domain/hosting access (4tag.co.in).
+High-resolution logo (AI/SVG/PNG), product photos, updated specs and new products since 2021, certifications, and domain/hosting access (4tag.co.in).
 
 ## Working conventions
 
