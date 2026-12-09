@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Foretag InfoTech | RFID Tags, Readers &amp; Tracking Solutions in India</title>
+<meta name="description" content="Foretag InfoTech supplies RFID tags, readers, wristbands, software and CCTV, and builds complete RFID tracking solutions for vehicles, warehouses, laundry, retail, hospitals and smart cities.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ============ Icon sprite ============ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-signal" viewBox="0 0 24 24"><path d="M5 9.5a10 10 0 0 1 14 0"/><path d="M7.8 12.6a6 6 0 0 1 8.4 0"/><path d="M10.4 15.6a2.2 2.2 0 0 1 3.2 0"/><circle cx="12" cy="19" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 5 5L20 7"/></symbol>
+  <symbol id="i-badge" viewBox="0 0 24 24"><path d="M12 2l3 2.2 3.7-.2 1.1 3.5 3 2.2-1.2 3.5 1.2 3.5-3 2.2-1.1 3.5-3.7-.2L12 24l-3-2.2-3.7.2-1.1-3.5-3-2.2 1.2-3.5L2.2 9.3l3-2.2 1.1-3.5 3.7.2z" transform="scale(.9) translate(1.3 0)"/><path d="m8.5 12 2.3 2.3L15.5 9.6"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/></symbol>
+  <symbol id="i-reader" viewBox="0 0 24 24"><rect x="7" y="9" width="10" height="13" rx="2"/><path d="M10 18h4"/><path d="M8.5 5.5a5 5 0 0 1 7 0"/><path d="M6 3a8.5 8.5 0 0 1 12 0"/></symbol>
+  <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="5" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 15v2M11 11v6M15 7v10M19 12v5"/></symbol>
+  <symbol id="i-city" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V8l6-3v16"/><path d="M11 21V3l8 4v14"/><path d="M8 10v.01M8 13v.01M8 16v.01M14 9v.01M14 12v.01M14 15v.01M17 11v.01M17 14v.01"/></symbol>
+  <symbol id="i-cctv" viewBox="0 0 24 24"><path d="M3 7.5 15 4l2 5.5-12 3.5z"/><path d="m17 9.5 3-1 1 3-3 1"/><path d="M8 12.5 9 16H4v5"/><path d="M4 18.5h5"/></symbol>
+  <symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M9 6V4h6v2"/><path d="M6 6l1 15h10l1-15"/><path d="m10 11 1.5 2L14 10"/><path d="M12 13v4"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="18" rx="2"/><path d="M9 2h6v4H9z"/><path d="m9 13 2 2 4-4"/></symbol>
+  <symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 7.1-.9l.5.3a2 2 0 0 0 1.4.3L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M21.3 15.3 8.7 2.7a1 1 0 0 0-1.4 0L2.7 7.3a1 1 0 0 0 0 1.4l12.6 12.6a1 1 0 0 0 1.4 0l4.6-4.6a1 1 0 0 0 0-1.4z"/><path d="m7.5 10.5 2-2M10.5 13.5l2-2M13.5 16.5l2-2"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4"/><path d="M4 4h13l-2 4 2 4H4"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><rect x="2" y="14" width="5" height="7" rx="2"/><rect x="17" y="14" width="5" height="7" rx="2"/><path d="M19.5 21a3 3 0 0 1-3 2H13"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></symbol>
+  <symbol id="sig-big" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round"><path d="M30 88a100 100 0 0 1 140 0"/><path d="M58 116a60 60 0 0 1 84 0"/><path d="M84 142a22 22 0 0 1 32 0"/></g><circle cx="100" cy="172" r="12" fill="currentColor"/></symbol>
+</svg>
+
+<!-- ============ Top bar (desktop) ============ -->
+<div class="topbar">
+  <div class="wrap">
+    <ul>
+      <li><svg class="ico"><use href="#i-phone"/></svg> <span class="ph">Phone number</span></li>
+      <li><a href="mailto:info@4tag.co.in"><svg class="ico"><use href="#i-mail"/></svg>info@4tag.co.in</a></li>
+      <li><svg class="ico"><use href="#i-badge"/></svg>MSME registered</li>
+    </ul>
+    <ul>
+      <li><a href="#quote"><svg class="ico"><use href="#i-download"/></svg>Download catalogue</a></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ Header ============ -->
+<header class="hdr over" id="hdr">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Foretag InfoTech home">
+      <img class="l-white" src="assets/foretag-logo-white.png" alt="Foretag InfoTech Private Limited" width="576" height="198">
+      <img class="l-color" src="assets/foretag-logo.png" alt="Foretag InfoTech Private Limited" width="576" height="198">
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav">
+        <li><a href="index.html" class="on">Home</a></li>
+        <li><a href="#why">About</a></li>
+        <li>
+          <button aria-expanded="false" aria-haspopup="true">Products <svg class="ico chev"><use href="#i-chev"/></svg></button>
+          <div class="drop">
+            <div class="mega">
+              <a href="#products"><img src="assets/img/prod-inlays-labels.jpg" alt="" width="52" height="40">RFID Inlays &amp; Labels</a>
+              <a href="#products"><img src="assets/img/prod-windshield-vehicle.jpg" alt="" width="52" height="40">Windshield &amp; Vehicle Tags</a>
+              <a href="#products"><img src="assets/img/prod-laundry.jpg" alt="" width="52" height="40">RFID Laundry Tags</a>
+              <a href="#products"><img src="assets/img/prod-jewellery.jpg" alt="" width="52" height="40">RFID Jewellery Tags</a>
+              <a href="#products"><img src="assets/img/prod-industrial.jpg" alt="" width="52" height="40">Industrial RFID Tags</a>
+              <a href="#products"><img src="assets/img/prod-wristbands.jpg" alt="" width="52" height="40">RFID Wristbands</a>
+              <a href="#products"><img src="assets/img/prod-readers-cctv.jpg" alt="" width="52" height="40">Readers, Software &amp; CCTV</a>
+              <a href="#products" class="all">View all products <svg class="ico"><use href="#i-arrow"/></svg></a>
+            </div>
+          </div>
+        </li>
+        <li>
+          <button aria-expanded="false" aria-haspopup="true">Solutions <svg class="ico chev"><use href="#i-chev"/></svg></button>
+          <div class="drop">
+            <a href="#solutions"><svg class="ico"><use href="#i-route"/></svg>Vehicle Tracking &amp; Parking</a>
+            <a href="#solutions"><svg class="ico"><use href="#i-layers"/></svg>Warehouse, Asset &amp; Inventory</a>
+            <a href="#solutions"><svg class="ico"><use href="#i-tag"/></svg>Laundry Management</a>
+            <a href="#solutions"><svg class="ico"><use href="#i-badge"/></svg>Jewellery &amp; Retail</a>
+            <a href="#solutions"><svg class="ico"><use href="#i-headset"/></svg>Hospital &amp; Event Management</a>
+            <a href="#solutions"><svg class="ico"><use href="#i-shield"/></svg>Campus, Employee &amp; Security</a>
+            <a href="#solutions"><svg class="ico"><use href="#i-chip"/></svg>Logistics, Plant Automation &amp; Solar</a>
+          </div>
+        </li>
+        <li>
+          <button aria-expanded="false" aria-haspopup="true">Consultancy <svg class="ico chev"><use href="#i-chev"/></svg></button>
+          <div class="drop">
+            <a href="#consultancy"><svg class="ico"><use href="#i-city"/></svg>Smart City</a>
+            <a href="#consultancy"><svg class="ico"><use href="#i-cctv"/></svg>Safe City</a>
+            <a href="#consultancy"><svg class="ico"><use href="#i-bin"/></svg>Waste Management</a>
+            <a href="#consultancy"><svg class="ico"><use href="#i-gear"/></svg>Industry 4.0</a>
+            <a href="#consultancy"><svg class="ico"><use href="#i-chip"/></svg>IoT Solutions</a>
+            <a href="#consultancy"><svg class="ico"><use href="#i-clipboard"/></svg>End-to-End Project Management</a>
+          </div>
+        </li>
+        <li><a href="#industries">Industries</a></li>
+        <li><a href="#quote">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn btn-primary" href="#quote">Get a Quote</a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-controls="mnav" aria-expanded="false"><svg class="ico"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ Mobile menu ============ -->
+<div class="mnav" id="mnav" aria-label="Menu">
+  <div class="mnav-top">
+    <img src="assets/foretag-logo-white.png" alt="Foretag InfoTech" width="576" height="198">
+    <button class="x" id="mclose" aria-label="Close menu"><svg class="ico"><use href="#i-x"/></svg></button>
+  </div>
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="#why">About</a></li>
+    <li><details><summary>Products <svg class="ico chev"><use href="#i-chev"/></svg></summary><ul>
+      <li><a href="#products">RFID Inlays &amp; Labels</a></li><li><a href="#products">Windshield &amp; Vehicle Tags</a></li><li><a href="#products">RFID Laundry Tags</a></li><li><a href="#products">RFID Jewellery Tags</a></li><li><a href="#products">Industrial RFID Tags</a></li><li><a href="#products">RFID Wristbands</a></li><li><a href="#products">Readers, Software &amp; CCTV</a></li></ul></details></li>
+    <li><details><summary>Solutions <svg class="ico chev"><use href="#i-chev"/></svg></summary><ul>
+      <li><a href="#solutions">Vehicle Tracking &amp; Parking</a></li><li><a href="#solutions">Warehouse, Asset &amp; Inventory</a></li><li><a href="#solutions">Laundry Management</a></li><li><a href="#solutions">Jewellery &amp; Retail</a></li><li><a href="#solutions">Hospital &amp; Event Management</a></li><li><a href="#solutions">Campus, Employee &amp; Security</a></li><li><a href="#solutions">Logistics, Plant Automation &amp; Solar</a></li></ul></details></li>
+    <li><details><summary>Consultancy <svg class="ico chev"><use href="#i-chev"/></svg></summary><ul>
+      <li><a href="#consultancy">Smart City</a></li><li><a href="#consultancy">Safe City</a></li><li><a href="#consultancy">Waste Management</a></li><li><a href="#consultancy">Industry 4.0</a></li><li><a href="#consultancy">IoT Solutions</a></li><li><a href="#consultancy">End-to-End Project Management</a></li></ul></details></li>
+    <li><a href="#industries">Industries</a></li>
+    <li><a href="#quote">Contact</a></li>
+  </ul>
+  <a class="btn btn-primary" href="#quote">Get a Quote</a>
+</div>
+
+<main>
+<!-- ============ Hero ============ -->
+<section class="hero" aria-label="Introduction">
+  <video autoplay muted loop playsinline preload="metadata" poster="assets/video/hero-poster.jpg" aria-hidden="true">
+    <source src="assets/video/hero-loop.mp4" type="video/mp4">
+  </video>
+  <div class="wrap">
+    <div>
+      <div class="hero-tags"><span>RFID tags</span><span>Readers &amp; software</span><span>Smart city &amp; IoT</span></div>
+      <h1>RFID tags and tracking solutions that make every item visible</h1>
+      <p>From windshield tags at the toll gate to laundry tags in the wash, Foretag supplies the hardware and builds the system that tracks it, end to end.</p>
+      <div class="hero-btns">
+        <a class="btn btn-primary" href="#quote">Get a Quote <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#products">Explore Products</a>
+      </div>
+    </div>
+    <aside class="read" aria-label="Tag range at a glance">
+      <div class="read-top">
+        <div class="pulse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="a3" d="M5 9.5a10 10 0 0 1 14 0"/><path class="a2" d="M7.8 12.6a6 6 0 0 1 8.4 0"/><path class="a1" d="M10.4 15.6a2.2 2.2 0 0 1 3.2 0"/><circle cx="12" cy="19" r="1.4" fill="currentColor" stroke="none"/></svg></div>
+        <div><b>Tag range at a glance</b><small>Read, track, report</small></div>
+      </div>
+      <dl>
+        <div><dt>UHF inlays</dt><dd>840–960 MHz</dd></div>
+        <div><dt>HF inlays</dt><dd>13.56 MHz</dd></div>
+        <div><dt>Windshield tags</dt><dd>Up to 12 m read</dd></div>
+        <div><dt>Tag families</dt><dd>10</dd></div>
+      </dl>
+    </aside>
+  </div>
+  <span class="scroll-cue" aria-hidden="true"></span>
+</section>
+
+<!-- ============ Trust ============ -->
+<section class="trust" aria-label="Why buyers trust Foretag">
+  <div class="wrap">
+    <div class="stats">
+      <div class="stat"><div class="stat-ico"><svg class="ico"><use href="#i-calendar"/></svg></div><div><b>XX+</b><span>Years of experience</span><span class="ph">To confirm</span></div></div>
+      <div class="stat"><div class="stat-ico"><svg class="ico"><use href="#i-flag"/></svg></div><div><b>XXX+</b><span>Projects delivered</span><span class="ph">To confirm</span></div></div>
+      <div class="stat"><div class="stat-ico"><svg class="ico"><use href="#i-layers"/></svg></div><div><b data-count="21">21+</b><span>RFID solutions</span></div></div>
+      <div class="stat"><div class="stat-ico"><svg class="ico"><use href="#i-tag"/></svg></div><div><b data-count="10">10</b><span>Tag families with full specs</span></div></div>
+    </div>
+    <div class="logos">
+      <p>Trusted by businesses and public bodies across India</p>
+      <div class="marquee" aria-label="Client logos (placeholders)">
+        <div class="track">
+          <div class="clogo">Client logo</div><div class="clogo">Client logo</div><div class="clogo">Client logo</div><div class="clogo">Client logo</div><div class="clogo">Client logo</div><div class="clogo">Client logo</div><div class="clogo">Client logo</div><div class="clogo">Client logo</div>
+          <div class="clogo" aria-hidden="true">Client logo</div><div class="clogo" aria-hidden="true">Client logo</div><div class="clogo" aria-hidden="true">Client logo</div><div class="clogo" aria-hidden="true">Client logo</div><div class="clogo" aria-hidden="true">Client logo</div><div class="clogo" aria-hidden="true">Client logo</div><div class="clogo" aria-hidden="true">Client logo</div><div class="clogo" aria-hidden="true">Client logo</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Products ============ -->
+<section class="band" id="products">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>Our products</span>
+        <h2 class="h2">RFID tags for every surface, item and environment</h2>
+        <p class="lead">Ten tag families with published specs, plus the readers, software and CCTV to put them to work.</p>
+      </div>
+      <a class="btn btn-outline" href="#quote"><svg class="ico"><use href="#i-download"/></svg>Download Catalogue</a>
+    </div>
+    <div class="pgrid">
+      <a class="pcard" href="#products"><div class="pimg"><img src="assets/img/prod-inlays-labels.jpg" alt="RFID card being read at an access reader" width="800" height="600" loading="lazy"></div><div class="pbody"><span class="chip">HF 13.56 MHz · UHF 840–960 MHz</span><h3>RFID Inlays &amp; Labels</h3><p>Inlays and printable labels in multiple sizes and read ranges.</p><span class="link">View details <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="pcard" href="#products"><div class="pimg"><img src="assets/img/prod-windshield-vehicle.jpg" alt="Vehicle entrance with boom barrier" width="800" height="600" loading="lazy"></div><div class="pbody"><span class="chip">Up to 12 m read range</span><h3>Windshield &amp; Vehicle Tags</h3><p>Vehicle ID for fleets, toll lanes, parking and gated entry.</p><span class="link">View details <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="pcard" href="#products"><div class="pimg"><img src="assets/img/prod-laundry.jpg" alt="Industrial laundry machine with linen cart" width="800" height="600" loading="lazy"></div><div class="pbody"><span class="chip">Washable silicone</span><h3>RFID Laundry Tags</h3><p>Washable tags for garments, apparel, uniforms and linen.</p><span class="link">View details <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="pcard" href="#products"><div class="pimg"><img src="assets/img/prod-jewellery.jpg" alt="Gold jewellery on display in a store" width="800" height="600" loading="lazy"></div><div class="pbody"><span class="chip">Hard tags · Label tags</span><h3>RFID Jewellery Tags</h3><p>Tag every piece for fast stock counts and store automation.</p><span class="link">View details <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="pcard" href="#products"><div class="pimg"><img src="assets/img/prod-industrial.jpg" alt="Tyres stacked in a warehouse" width="800" height="600" loading="lazy"></div><div class="pbody"><span class="chip">Tyre · Pallet · Solar · IT asset</span><h3>Industrial RFID Tags</h3><p>Rugged tags for tyres, pallets and crates, solar PV and laptops.</p><span class="link">View details <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="pcard" href="#products"><div class="pimg"><img src="assets/img/prod-wristbands.jpg" alt="Hospital staff in a corridor" width="800" height="600" loading="lazy"></div><div class="pbody"><span class="chip">Patient ID · Events · Access</span><h3>RFID Wristbands</h3><p>Wristbands for hospital patient ID, events and access control.</p><span class="link">View details <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="pcard" href="#products"><div class="pimg"><img src="assets/img/prod-readers-cctv.jpg" alt="CCTV camera mounted on a wall" width="800" height="600" loading="lazy"></div><div class="pbody"><span class="chip">Fixed · Handheld · Gate</span><h3>Readers, Software &amp; CCTV</h3><p>Readers, Foretag tracking software and CCTV to complete the system.</p><span class="link">View details <svg class="ico"><use href="#i-arrow"/></svg></span></div></a>
+      <div class="pcard all">
+        <svg class="wm" aria-hidden="true"><use href="#sig-big"/></svg>
+        <h3>Need a tag that isn't listed?</h3>
+        <p>We make custom sizes, materials and printing for bulk orders.</p>
+        <a class="btn btn-primary" href="#quote">Get a Bulk Quote</a>
+        <a class="link" href="#products">View all products <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <p class="swipe"><svg class="ico"><use href="#i-arrow"/></svg>Swipe to see all products</p>
+  </div>
+</section>
+
+<!-- ============ Solutions ============ -->
+<section class="band grey" id="solutions">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>Our solutions</span>
+        <h2 class="h2">Complete RFID systems, built around how you work</h2>
+        <p class="lead">Tags, readers, software and installation from one team. Choose your use case to see how it works.</p>
+      </div>
+      <a class="link" href="#solutions">View all 21+ solutions <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="bento">
+      <a class="tile big t-a" href="#solutions"><img src="assets/img/sol-vehicle-parking.jpg" alt="Highway interchange with traffic at night" width="1200" height="800" loading="lazy"><h3>Vehicle Tracking &amp; Parking Management</h3><p>Toll, fleet, car wash, gated community access and parking, without stopping the vehicle.</p><span class="more">Explore <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile t-b" href="#solutions"><img src="assets/img/sol-warehouse-inventory.jpg" alt="Warehouse worker scanning stock" width="1200" height="800" loading="lazy"><h3>Warehouse, Asset &amp; Inventory</h3><p>Live stock visibility, item movement and anti-theft gates.</p><span class="more">Explore <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" href="#solutions"><img src="assets/img/sol-laundry.jpg" alt="Garment on a hanger with a tag" width="800" height="800" loading="lazy"><h3>Laundry Management</h3><p>Every garment, arrival to dispatch.</p><span class="more">Explore <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" href="#solutions"><img src="assets/img/sol-jewellery-retail.jpg" alt="Gold jewellery on a display tray" width="800" height="800" loading="lazy"><h3>Jewellery &amp; Retail</h3><p>Stock tracking, RFID + EAS, loyalty.</p><span class="more">Explore <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" href="#solutions"><img src="assets/img/sol-hospital-event.jpg" alt="Nurse with cart in a hospital corridor" width="800" height="800" loading="lazy"><h3>Hospital &amp; Event Management</h3><p>Patients, equipment and event access.</p><span class="more">Explore <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile" href="#solutions"><img src="assets/img/sol-campus-security.jpg" alt="Students walking on a campus" width="800" height="800" loading="lazy"><h3>Campus, Employee &amp; Security</h3><p>Attendance, guard patrol, files and armoury.</p><span class="more">Explore <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="tile t-g" href="#solutions"><img src="assets/img/sol-logistics-solar.jpg" alt="Shipping containers at a port" width="800" height="800" loading="lazy"><h3>Logistics, Plant Automation &amp; Solar</h3><p>Container and yard tracking, last-mile delivery, in-plant IoT and MNRE-compliant SPV solar tagging.</p><span class="more">Explore <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ How it works ============ -->
+<section class="band grey" style="padding-top:0" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="head" style="justify-content:center;text-align:center">
+      <div style="margin-inline:auto">
+        <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>How RFID works</span>
+        <h2 class="h2" id="how-h">From tag to report in four steps</h2>
+      </div>
+    </div>
+    <ol class="steps" style="list-style:none;margin:0;padding:0">
+      <li class="step"><div class="step-ico"><svg class="ico"><use href="#i-tag"/></svg><i>1</i></div><h3>Tag</h3><p>Fix an RFID tag to the vehicle, garment, pallet, asset or person.</p></li>
+      <li class="step"><div class="step-ico"><svg class="ico"><use href="#i-reader"/></svg><i>2</i></div><h3>Read</h3><p>Fixed, handheld or gate readers pick it up, with no line of sight needed.</p></li>
+      <li class="step"><div class="step-ico"><svg class="ico"><use href="#i-route"/></svg><i>3</i></div><h3>Track</h3><p>Foretag software logs every movement as it happens.</p></li>
+      <li class="step"><div class="step-ico"><svg class="ico"><use href="#i-chart"/></svg><i>4</i></div><h3>Report</h3><p>Dashboards and alerts show what is where, and what is missing.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ Consultancy ============ -->
+<section class="band consult" id="consultancy">
+  <svg class="wm" aria-hidden="true"><use href="#sig-big"/></svg>
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>Consultancy &amp; services</span>
+        <h2 class="h2">More than a hardware supplier. Your project partner.</h2>
+        <p class="lead">We help cities, PSUs and enterprises plan, build and run large tracking and surveillance projects, from the first survey to handover.</p>
+      </div>
+    </div>
+    <div class="cgrid">
+      <a class="ccard" href="#consultancy"><span class="cico"><svg class="ico"><use href="#i-city"/></svg></span><h3>Smart City</h3><p>Smart parking, traffic, utilities and command-centre integration.</p><span class="link">Learn more <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="ccard" href="#consultancy"><span class="cico"><svg class="ico"><use href="#i-cctv"/></svg></span><h3>Safe City</h3><p>CCTV networks, vehicle identification, access control and city-wide security planning.</p><span class="link">Learn more <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="ccard" href="#consultancy"><span class="cico"><svg class="ico"><use href="#i-bin"/></svg></span><h3>Waste Management</h3><p>RFID bin tagging, vehicle and route tracking, door-to-door collection monitoring.</p><span class="link">Learn more <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="ccard" href="#consultancy"><span class="cico"><svg class="ico"><use href="#i-gear"/></svg></span><h3>Industry 4.0</h3><p>In-plant automation, machine and material tracking, real-time dashboards.</p><span class="link">Learn more <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="ccard" href="#consultancy"><span class="cico"><svg class="ico"><use href="#i-chip"/></svg></span><h3>IoT Solutions</h3><p>Sensors, gateways, connectivity and software designed around your use case.</p><span class="link">Learn more <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+      <a class="ccard" href="#consultancy"><span class="cico"><svg class="ico"><use href="#i-clipboard"/></svg></span><h3>End-to-End Project Management</h3><p>Survey, design, procurement, installation, training, handover and support.</p><span class="link">Learn more <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+    </div>
+    <div class="consult-cta">
+      <p>Planning a smart city, safe city or Industry 4.0 project?<small>For municipal bodies, smart city SPVs, PSUs, factories and large campuses.</small></p>
+      <a class="btn btn-primary" href="#quote">Book a Consultation <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Industries ============ -->
+<section class="band" id="industries">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>Industries we serve</span>
+        <h2 class="h2">Trusted across six core industries</h2>
+      </div>
+      <a class="link" href="#industries">See industry solutions <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="igrid">
+      <a class="itile" href="#industries"><img src="assets/img/ind-manufacturing.jpg" alt="Robotic arm on a factory line" width="800" height="1000" loading="lazy"><h3>Manufacturing</h3><p>WIP, tools and in-plant automation</p></a>
+      <a class="itile" href="#industries"><img src="assets/img/ind-retail.jpg" alt="Retail store with clothing racks" width="800" height="1000" loading="lazy"><h3>Retail</h3><p>Stock accuracy and anti-theft</p></a>
+      <a class="itile" href="#industries"><img src="assets/img/ind-textile.jpg" alt="Workers handling fabric rolls in a textile factory" width="800" height="1000" loading="lazy"><h3>Textile</h3><p>Garments, rolls and laundry</p></a>
+      <a class="itile" href="#industries"><img src="assets/img/ind-logistics.jpg" alt="Aerial view of a container yard" width="800" height="1000" loading="lazy"><h3>Transport &amp; Logistics</h3><p>Fleet, toll and containers</p></a>
+      <a class="itile" href="#industries"><img src="assets/img/ind-healthcare.jpg" alt="Patient's hands resting on a hospital bed" width="800" height="1000" loading="lazy"><h3>Healthcare</h3><p>Patients and equipment</p></a>
+      <a class="itile" href="#industries"><img src="assets/img/ind-warehousing.jpg" alt="Warehouse worker scanning drums" width="800" height="1000" loading="lazy"><h3>Warehousing</h3><p>Inventory and dispatch</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Why Foretag ============ -->
+<section class="band grey" id="why">
+  <div class="wrap why">
+    <div class="why-pic">
+      <svg class="why-sig" aria-hidden="true"><use href="#sig-big"/></svg>
+      <img src="assets/img/why-foretag.jpg" alt="Engineer in a hard hat using a tablet on site" width="1000" height="1100" loading="lazy">
+      <div class="why-badge"><b>One partner</b><span>From consulting and hardware to installation and support</span></div>
+    </div>
+    <div>
+      <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>Why Foretag</span>
+      <h2 class="h2">Inspiring ideas for innovations, delivered on the ground</h2>
+      <p class="lead">Foretag InfoTech is an MSME-registered technology company that designs, supplies and installs RFID systems for businesses and public bodies across India.</p>
+      <div class="blist">
+        <div class="bitem"><span class="bico"><svg class="ico"><use href="#i-handshake"/></svg></span><div><h3>One team, start to finish</h3><p>Consulting, system design, supply, installation, integration and AMC from a single point of contact.</p></div></div>
+        <div class="bitem"><span class="bico"><svg class="ico"><use href="#i-ruler"/></svg></span><div><h3>Custom tags for your use case</h3><p>Sizes, materials, mounting and printing made to fit your items and surfaces.</p></div></div>
+        <div class="bitem"><span class="bico"><svg class="ico"><use href="#i-badge"/></svg></span><div><h3>MSME-registered Indian company</h3><p>Foretag InfoTech Private Limited, based in Deoghar, Jharkhand.</p></div></div>
+        <div class="bitem"><span class="bico"><svg class="ico"><use href="#i-clock"/></svg></span><div><h3>Quick, local support</h3><p>Fast answers on WhatsApp and phone, with on-site support when you need it.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="band" id="faq">
+  <div class="wrap faq">
+    <div class="faq-side">
+      <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>FAQ</span>
+      <h2 class="h2">Questions buyers ask us</h2>
+      <p class="lead">Quick answers on tags, read ranges, custom orders and installation.</p>
+      <div class="faq-help">
+        <b>Still have a question?</b>
+        <p>Talk to an RFID specialist on WhatsApp. We usually reply within the working day.</p>
+        <a class="btn btn-wa" href="#quote"><svg class="ico" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg>Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div>
+      <details class="qa" open><summary>What is the difference between UHF and HF RFID tags?<span class="pm"><svg class="ico"><use href="#i-plus"/></svg></span></summary><div class="ans">HF tags work at 13.56 MHz and read at short range, which suits access cards, jewellery and item-level tagging. UHF tags work at 840–960 MHz, read from much further away and can read many tags at once, which suits vehicles, warehouses and supply chains.</div></details>
+      <details class="qa"><summary>What read range do your windshield tags offer?<span class="pm"><svg class="ico"><use href="#i-plus"/></svg></span></summary><div class="ans">Foretag windshield tags read at up to 12 metres. The exact range depends on the reader, antenna and how the tag is mounted, so we confirm it during the site survey.</div></details>
+      <details class="qa"><summary>Can you supply custom RFID tags in bulk?<span class="pm"><svg class="ico"><use href="#i-plus"/></svg></span></summary><div class="ans">Yes. Share the item, surface, quantity and the read range you need, and we will recommend a tag and send a bulk quote. Custom sizes, materials and printing are available.</div></details>
+      <details class="qa"><summary>Do you provide installation and support?<span class="pm"><svg class="ico"><use href="#i-plus"/></svg></span></summary><div class="ans">Yes. We handle the site survey, system design, installation, software integration and staff training, and offer AMC and support after handover.</div></details>
+      <details class="qa"><summary>Which industries do you work with?<span class="pm"><svg class="ico"><use href="#i-plus"/></svg></span></summary><div class="ans">Manufacturing, retail, textile, transport and logistics, healthcare and warehousing, as well as municipal bodies and smart city projects.</div></details>
+      <p class="draft"><span class="ph">Draft</span>Answers to be confirmed by the Foretag team.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Quote ============ -->
+<section class="band grey" id="quote">
+  <div class="wrap">
+    <div class="quote">
+      <div class="qside">
+        <svg class="wm" aria-hidden="true"><use href="#sig-big"/></svg>
+        <span class="kicker"><svg class="ico"><use href="#i-signal"/></svg>Get a quote</span>
+        <h2 class="h2">Tell us what you need to track</h2>
+        <p class="lead">Share a few details and an RFID specialist will get back to you with the right tags, hardware and a price.</p>
+        <div class="qcontact">
+          <div><span class="ci"><svg class="ico"><use href="#i-phone"/></svg></span><span><small>Call us</small><span class="ph">Phone number</span></span></div>
+          <a href="mailto:info@4tag.co.in"><span class="ci"><svg class="ico"><use href="#i-mail"/></svg></span><span><small>Email</small><b>info@4tag.co.in</b></span></a>
+          <div><span class="ci"><svg class="ico"><use href="#i-pin"/></svg></span><span><small>Office</small><b>Deoghar, Jharkhand</b></span></div>
+        </div>
+        <div class="qpromise">
+          <span><svg class="ico"><use href="#i-check"/></svg>Free consultation</span>
+          <span><svg class="ico"><use href="#i-check"/></svg>Custom tags</span>
+          <span><svg class="ico"><use href="#i-check"/></svg>Pan-India supply</span>
+        </div>
+      </div>
+      <div class="qform" id="qform">
+        <form id="quoteForm" novalidate>
+          <h3>Request a quote</h3>
+          <p>We'll send the catalogue along with your quote.</p>
+          <div class="fgrid">
+            <div class="field"><label for="q-name">Name <i>*</i></label><input id="q-name" name="name" autocomplete="name" required></div>
+            <div class="field"><label for="q-company">Company</label><input id="q-company" name="company" autocomplete="organization"></div>
+            <div class="field"><label for="q-mobile">Mobile <i>*</i></label><input id="q-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" required></div>
+            <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email"></div>
+            <div class="field full"><label for="q-product">Product or solution interested in</label>
+              <select id="q-product" name="product">
+                <option>Select an option</option>
+                <optgroup label="Products"><option>RFID Inlays &amp; Labels</option><option>Windshield &amp; Vehicle Tags</option><option>RFID Laundry Tags</option><option>RFID Jewellery Tags</option><option>Industrial RFID Tags</option><option>RFID Wristbands</option><option>Readers, Software &amp; CCTV</option></optgroup>
+                <optgroup label="Solutions &amp; consultancy"><option>Vehicle tracking &amp; parking</option><option>Warehouse &amp; inventory</option><option>Laundry management</option><option>Smart city / Safe city</option><option>Industry 4.0 / IoT</option><option>Something else</option></optgroup>
+              </select></div>
+            <div class="field full"><label for="q-msg">Message</label><textarea id="q-msg" name="message" placeholder="Quantity, application, location and timeline"></textarea></div>
+          </div>
+          <button class="btn btn-primary" type="submit">Get My Quote <svg class="ico"><use href="#i-arrow"/></svg></button>
+          <p class="fnote">Your details are only used to reply to this enquiry.</p>
+        </form>
+        <div class="thanks" role="status">
+          <div class="tick"><svg class="ico"><use href="#i-check"/></svg></div>
+          <h3>Thank you, we've got your request</h3>
+          <p>An RFID specialist will contact you shortly. For a faster reply, message us on WhatsApp.</p>
+          <button class="btn btn-outline" type="button" id="qreset">Send another enquiry</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="ftr">
+  <div class="wrap">
+    <div class="fgrid4">
+      <div class="fbrand">
+        <div><img src="assets/foretag-logo-white.png" alt="Foretag InfoTech Private Limited" width="576" height="198"></div>
+        <div><p>RFID tags, readers, software and complete tracking solutions for businesses and public bodies across India.</p><em>Inspiring Ideas for Innovations</em></div>
+      </div>
+      <div><h4>Products</h4><ul><li><a href="#products">Inlays &amp; Labels</a></li><li><a href="#products">Windshield Tags</a></li><li><a href="#products">Laundry Tags</a></li><li><a href="#products">Jewellery Tags</a></li><li><a href="#products">Industrial Tags</a></li><li><a href="#products">Wristbands</a></li><li><a href="#products">Readers &amp; CCTV</a></li></ul></div>
+      <div><h4>Solutions</h4><ul><li><a href="#solutions">Vehicle &amp; Parking</a></li><li><a href="#solutions">Warehouse &amp; Inventory</a></li><li><a href="#solutions">Laundry</a></li><li><a href="#solutions">Jewellery &amp; Retail</a></li><li><a href="#solutions">Hospital &amp; Events</a></li><li><a href="#solutions">Campus &amp; Security</a></li><li><a href="#solutions">Logistics &amp; Solar</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="#why">About us</a></li><li><a href="#consultancy">Consultancy</a></li><li><a href="#industries">Industries</a></li><li><a href="#faq">FAQ</a></li><li><a href="#quote">Contact</a></li><li><a href="#quote">Download catalogue</a></li></ul></div>
+      <div class="fcontact-col"><h4>Get in touch</h4>
+        <ul class="fcontact">
+          <li><svg class="ico"><use href="#i-pin"/></svg><span>Deoghar, Jharkhand <span class="ph">Full address</span></span></li>
+          <li><svg class="ico"><use href="#i-phone"/></svg><span class="ph">Phone number</span></li>
+          <li><svg class="ico"><use href="#i-mail"/></svg><a href="mailto:info@4tag.co.in">info@4tag.co.in</a></li>
+        </ul>
+        <div class="fmap">Google Map</div>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 Foretag InfoTech Private Limited. All rights reserved.</span>
+      <ul><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Use</a></li></ul>
+    </div>
+  </div>
+</footer>
+<div class="review"><b>Design mockup v1.</b> Photos and video are stock images to be replaced with Foretag's own. Items marked <span class="ph">To confirm</span> need details from the Foretag team.</div>
+
+<!-- ============ Floating actions ============ -->
+<a class="wa-float" href="#quote" aria-label="Chat on WhatsApp"><svg class="ico"><use href="#i-wa"/></svg></a>
+<nav class="mbar" aria-label="Quick contact">
+  <a href="#quote"><svg class="ico"><use href="#i-phone"/></svg>Call</a>
+  <a class="m-wa" href="#quote"><svg class="ico" style="fill:currentColor;stroke:none"><use href="#i-wa"/></svg>WhatsApp</a>
+  <a class="m-q" href="#quote">Get a Quote <svg class="ico"><use href="#i-arrow"/></svg></a>
+</nav>
+
+<script src="main.js"></script>
+</body>
+</html>

@@ -79,14 +79,16 @@ High-resolution logo (AI/SVG/PNG), product photos, updated specs and new product
 
 ## Working conventions
 
-- **Format:** static HTML/CSS mockups (one shared stylesheet holding the design tokens above), so they look like the real site, work on phones, and carry over into the WordPress build. Publish a shareable link for client review; export PDF or PNG only if the client asks for it.
+- **Format:** static HTML/CSS mockups (one shared stylesheet holding the design tokens above), so they look like the real site, work on phones, and carry over into the WordPress build. Deliver the HTML files themselves; do not publish them as Claude artifacts. Export PDF or PNG only if the client asks for it.
 - **Folder structure (required):**
   ```
   project-details/          client inputs (proposal, company profile, logos, photos). Read-only.
   designs/
     v1/                     everything for version 1 lives here, and only here
-      NN-page-slug.html     one file per page, numbered as above (01-home.html, 05-rfid-windshield-vehicle-tags.html)
+      index.html            the home page (page 1)
+      NN-page-slug.html     every other page, numbered as above (05-rfid-windshield-vehicle-tags.html)
       styles.css            shared stylesheet with the design tokens
+      main.js               shared behaviour (header, menus, FAQ, form)
       assets/               images, icons, fonts used by v1
       feedback.md           client feedback received on v1
     v2/                     next version, same layout, created only when a new version is sent
