@@ -50,6 +50,9 @@ product = page 5, solution = page 12, consultancy = page 20.
 ## Contact details used
 - Phone / WhatsApp: +91 99108 31371 (top bar, quote panels, contact page, footer; Call and WhatsApp buttons link to it)
 - Email: info@4tag.co.in
+- Office address: House No 17, Govind Khaware Lane, B. Deoghar, Jharkhand 814112, India (footer, quote panels, contact page, privacy and terms). From the Foretag product PDF (company profile).
+- Incorporated 28 September 2020 (Home and About stats, About milestones). From the go-live sheet reply, 9 Dec 2026.
+- Product specs (frequency, protocol, read range, sizes, material, mounting, applications) for inlays and labels, windshield, wire laundry, jewellery label and hard, tyre, pallet/crate, solar and laptop tags: from the Foretag product PDF. Rows the PDF does not cover are still demo values (see below).
 
 ## Decisions
 - Home page client strip shows generic sector marks (Municipal Corporation, Smart City SPV, Logistics Park, City Hospital, Steel Plant, Retail Chain, Gold Jewellers, Central Warehousing), not client logos. Decided 9 Dec 2026; we are not asking Foretag for logos.
@@ -60,17 +63,13 @@ Made-up values so the mockups look finished. Confirm or replace each one with Fo
 
 | Where | Where on the page | Demo value shown | Replace with |
 |---|---|---|---|
-| Home, About | Trust panel / stats band | 8+ years, 250+ projects delivered | Real years in business and project count |
-| All pages | Quote panels, contact page, footer | Deoghar, Jharkhand 814112, India | Full street address |
+| Home, About | Trust panel / stats band | 11 industries served (replaces project count: Foretag keeps no project record) | Confirm the count |
 | All pages | Footer map, contact page map | Google Map of Deoghar town | Map pinned to the office |
 | All pages | FAQ answers | Drafted from the proposal | Answers confirmed by Foretag |
-| Windshield & Vehicle Tags | Key specs, two spec tables | 860–960 MHz (865–867 India band); 110×30 mm PET windshield tag; 130×42×6 mm ABS headlamp tag, up to 8 m on metal, IP67; temperatures, memory | Specs from the company profile (12 m range is from the proposal) |
+| Windshield & Vehicle Tags | Spec tables | Windshield tag: 110×30 mm size, memory, tamper-evident, temperature, printing. Whole headlamp / anti-metal tag (not in the PDF) | Confirm, or remove the headlamp tag |
 | Windshield & Vehicle Tags | FAQ | MOQ 500 standard / 1,000 custom | Real MOQ |
 | Vehicle Tracking & Parking | Hero stats, FAQs | Gate opens in under 2 s; 3–5 days per gate, 2–4 weeks for large sites | Confirmed figures |
-| Smart City | Hero stats | 12+ city projects; 4 states | Real counts |
-| Safe City | Hero stats | 1,800+ camera locations surveyed; 9 safe city and campus projects | Real counts |
-| Waste Management | Hero stats | 1.2 lakh households; 6 urban local bodies; daily ward-wise reports | Real counts / reporting frequency |
-| Industry 4.0 | Hero stats | 15+ plants assessed; 8–12% OEE gain in year one | Real figures, or remove |
+| Waste Management | Hero stats | Daily ward-wise reports | Confirm reporting frequency |
 | Laundry Management | Hero stats | 300+ items in one bulk read; 200-wash tag life; 99.5% count accuracy | Confirmed figures |
 | Laundry Management | Benefits card | 20-minute cart count down to under 10 seconds | Real comparison from a Foretag site |
 | Warehouse, Asset & Inventory | Hero stats | 10× faster than barcode; up to 99% accuracy; 500+ tags read per second | Confirmed figures / reader spec |
@@ -84,8 +83,8 @@ Made-up values so the mockups look finished. Confirm or replace each one with Fo
 | Logistics, Plant Automation & Solar | Hero stats | 99.8% dock-door read accuracy; 25+ year solar tag life | Confirmed figures |
 | Logistics, Plant Automation & Solar | MNRE card, FAQs | Solar tag data fields; SAP, Tally, Oracle, MES integration | Current MNRE data fields; confirmed integrations |
 | All solution pages | Enquiry side panel | Free site survey; installation & training; AMC support; call back within one working day | Confirm once for all pages |
-| About | Stats band | 8+ years, 250+ projects, 21+ solutions, 10 tag families (same as home) | Confirmed figures |
-| About | Milestones | 2017 founded; 2018 vehicle/parking; 2020 laundry, jewellery, wristbands; 2022 industrial tags and software; 2024 consultancy; 2026 250+ projects | Real company history |
+| About | Stats band | 11 industries, 21+ solutions, 10 tag families (same as home) | Confirmed figures |
+| About | Milestones | 2024 consultancy practice; 2026 21+ solutions, 11 industries (2020 incorporation and 2021 range are real) | Confirm the years |
 | About | Mission, vision, values; team role cards | Copy and 4 roles written for the mockup | Foretag's own statements and team structure |
 | About | Why Foretag / FAQ | "MSME registration details shared on request" | Confirm wording or show the Udyam number |
 | Contact | Office hours | Mon–Sat 9:30 am–6:30 pm, Sunday closed; WhatsApp replies within the working day | Real hours |
@@ -93,19 +92,19 @@ Made-up values so the mockups look finished. Confirm or replace each one with Fo
 | Contact | FAQ | Quote within 1 working day; MOQ, samples, pan-India delivery | Real MOQ and lead times |
 | Thank-you | Next-step cards | Reply within one working day; catalogue by email | Real process |
 | Privacy Policy, Terms of Use | Whole page | Plain-English draft (3-year retention, Google Analytics, Deoghar jurisdiction) | Review by Foretag / a lawyer |
-| IoT Solutions | Hero stats, connectivity table | 3,500+ sensors deployed; LoRaWAN/NB-IoT/4G/Wi-Fi range and battery figures | Real count; confirmed figures |
+| IoT Solutions | Hero stats, connectivity table | 20–50 sensor pilot; LoRaWAN/NB-IoT/4G/Wi-Fi range and battery figures | Confirmed figures |
 | IoT Solutions | FAQs | Pilot of 20–50 sensors over 6–8 weeks; APIs, MQTT, file exports | Foretag's standard pilot and integrations |
-| Project Management | Hero stats | 60+ projects; 98% milestones on time; 4-hour AMC response | Real figures and SLA |
+| Project Management | Hero stats | 8–16 week site rollout; 4-hour AMC response | Real timeline and SLA |
 | Project Management | FAQs, Why Foretag | 8–16 weeks per site; quarterly preventive visits; spares in stock; in-house engineers | Confirmed timelines, AMC terms |
-| Consultancy & Services | Hero stat, training card | 60+ projects; manuals in English and Hindi | Real count; confirm languages |
+| Consultancy & Services | Training card | Manuals in English and Hindi | Confirm languages |
 | All consultancy pages | Booking form side panel | Free first meeting; vendor-neutral advice; Pan-India; reply within one working day | Confirm with Foretag |
-| RFID Inlays & Labels | Key specs, HF/UHF spec tables, sizes table | UHF up to 10 m; HF 2–10 cm (14443A) / up to 60 cm (15693); memory, temperatures, roll formats; 5 sample sizes with ranges | Specs from the Foretag company profile |
+| RFID Inlays & Labels | Spec tables, sizes table | Chip options, memory, NFC, temperatures, data retention, printing, roll supply; read range per size in the sizes table (sizes are real) | Confirm |
 | RFID Inlays & Labels | FAQ | MOQ 1,000 standard / 5,000 custom | Real MOQ |
-| RFID Laundry Tags | Key specs, two spec tables | 200+ / 150+ washes; 90 °C wash, 180–200 °C ironing, 40–60 bar; sizes 55×12×1.8 and 70×15×1.2 mm; up to 4–5 m | Specs from the company profile |
+| RFID Laundry Tags | Key specs, two spec tables | Silicone tag: 200+ washes, 90 °C wash / 180 °C ironing, 60 bar, 55×12×1.8 mm, chemicals. Whole woven textile tag (not in the PDF) | Confirm, or remove the woven tag |
 | RFID Laundry Tags | FAQ | 200–300 pieces counted in under a minute; MOQ 1,000 / 5,000 | Real figures |
-| RFID Jewellery Tags | Key specs, two spec tables | 1,000 pieces counted in about 2 minutes; label tag up to 1.5 m (72×12 / 60×24 mm); hard tag up to 3 m (38×22×5 mm) | Specs from the company profile |
+| RFID Jewellery Tags | Key specs, two spec tables | 1,000 pieces counted in about 2 minutes; sizes 72×12 / 60×24 mm and 38×22×5 mm (PDF says "variable"); memory, temperatures, printing | Real sizes and figures |
 | RFID Jewellery Tags | FAQ | Label tags from 1,000 pieces | Real MOQ |
-| Industrial RFID Tags | Key specs, 4 spec tables | Up to 10 m; tyre 4 m/2 m, 60×25 mm, −40 to +150 °C; pallet 10 m, 95×25×3 mm, IP68; solar 6 m, 25-year life, data fields; IT asset 3 m on metal, 40×15×1.5 mm | Specs from the company profile; current MNRE data fields |
+| Industrial RFID Tags | 4 spec tables | Tyre format and temperature; pallet IP68 and temperature; solar data fields, 25-year life, temperature; IT asset tamper-evident face and printing | Confirm; current MNRE data fields |
 | Industrial RFID Tags | FAQ | MOQ 500 standard / 5,000 solar | Real MOQ |
 | RFID Wristbands | Key specs, 4 spec tables | HF up to 5 cm, UHF up to 2 m; silicone 65/55 mm, IP68, 2–3 years; fabric 350×15 mm; disposable adult 260×25 / infant 180×20 mm, 30 days | Specs from the company profile |
 | RFID Wristbands | FAQ | MOQ 500 standard / 1,000 custom fabric; 10–15 working days | Real terms |
@@ -113,7 +112,6 @@ Made-up values so the mockups look finished. Confirm or replace each one with Fo
 | Readers, Software & CCTV | Software list, CCTV cards | Alerts, reports, REST API, Android app, cloud/on-premise; 2–8 MP, 50 m night vision, 8–64 ch NVR, 30-day storage | Confirmed features and CCTV range |
 | Readers, Software & CCTV | FAQ | 1-year warranty then AMC; ERP, HIS, parking billing, attendance integrations | Real terms |
 | All product pages | Note under buttons, Why Foretag, quote panel | Site survey, sample testing, pre-encoding, custom printing, AMC, pan-India supply | Confirm services offered |
-| Products overview | At-a-glance table (10 tag families) | Read ranges, materials and mounting for each family (windshield 12 m from the proposal) | Specs from the company profile |
 | Products overview | Hero stats, FAQ | 10 tag families; HF + UHF; up to 12 m; standard tags from 500 pieces; samples for pilots | Confirm |
 | Solutions overview | H1 and group intros | "21+" solutions, 23 named in seven groups, each with a one-line description | Confirm the list and count against the company profile |
 | Solutions overview | FAQs | Pilot of 2 to 4 weeks; ERP, WMS, HR integration by API or file export | Real pilot length and integrations |
