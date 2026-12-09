@@ -28,18 +28,18 @@ Checked 9 Dec 2026, after commit `44402f0` (go-live sheet replies applied).
    - The logo is a low-resolution cut from the proposal (576 × 198 px); we need AI, SVG or a high-res PNG.
    - All 42 photos and the hero video are stock.
    - Footer and contact maps point at Deoghar town, not the office.
-5. **Legal:** the Privacy Policy and Terms of Use are drafts that need review by Foretag or a lawyer.
-6. **Launch SEO is missing:**
+5. **Launch SEO is missing:**
    - no favicon, Open Graph tags, canonical tags or JSON-LD schema on any page
    - meta descriptions over 165 characters on 27 pages, which Google will cut off
-7. **Domain and hosting access** for 4tag.co.in has not been received.
+6. **Domain and hosting access** for 4tag.co.in has not been received.
 
-Items 3, 4 (maps) and 6 belong to the WordPress build phase, not this mockup folder.
+Items 3, 4 (maps) and 5 belong to the WordPress build phase, not this mockup folder.
 
 ## Resolved
 
 - **Phone number (9 Dec 2026):** the site used +91 99108 31371, but the Foretag product PDF gives mobile 93104 17739. On your instruction, all pages now use +91 93104 17739: displayed number, call links and WhatsApp links.
 - **Two products with no source (9 Dec 2026):** the woven textile laundry tag and the headlamp / anti-metal vehicle tag were in neither the Foretag PDF nor the proposal. Both removed; the laundry and windshield pages now show one spec table each.
+- **Privacy Policy and Terms of Use (9 Dec 2026):** marked resolved; the draft text stands as written. It still says the site uses Google Analytics, so add GA in the WordPress build or remove that section.
 
 ## Optional, from the Foretag PDF
 

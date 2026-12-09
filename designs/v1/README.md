@@ -55,6 +55,7 @@ product = page 5, solution = page 12, consultancy = page 20.
 - Product specs (frequency, protocol, read range, sizes, material, mounting, applications) for inlays and labels, windshield, wire laundry, jewellery label and hard, tyre, pallet/crate, solar and laptop tags: from the Foretag product PDF. Rows the PDF does not cover are still demo values (see below).
 
 ## Decisions
+- Privacy Policy and Terms of Use text accepted as written (9 Dec 2026). The privacy page says the site uses Google Analytics: add it in the build or edit that section.
 - Woven textile laundry tag and headlamp / anti-metal vehicle tag removed (9 Dec 2026): neither is in the Foretag product PDF or the proposal.
 - Home page client strip shows generic sector marks (Municipal Corporation, Smart City SPV, Logistics Park, City Hospital, Steel Plant, Retail Chain, Gold Jewellers, Central Warehousing), not client logos. Decided 9 Dec 2026; we are not asking Foretag for logos.
 - Consultancy pages have no project-experience section (removed 9 Dec 2026).
@@ -92,7 +93,6 @@ Made-up values so the mockups look finished. Confirm or replace each one with Fo
 | Contact | Visit section | Office visits by appointment; site visits across India | Confirm |
 | Contact | FAQ | Quote within 1 working day; MOQ, samples, pan-India delivery | Real MOQ and lead times |
 | Thank-you | Next-step cards | Reply within one working day; catalogue by email | Real process |
-| Privacy Policy, Terms of Use | Whole page | Plain-English draft (3-year retention, Google Analytics, Deoghar jurisdiction) | Review by Foretag / a lawyer |
 | IoT Solutions | Hero stats, connectivity table | 20–50 sensor pilot; LoRaWAN/NB-IoT/4G/Wi-Fi range and battery figures | Confirmed figures |
 | IoT Solutions | FAQs | Pilot of 20–50 sensors over 6–8 weeks; APIs, MQTT, file exports | Foretag's standard pilot and integrations |
 | Project Management | Hero stats | 8–16 week site rollout; 4-hour AMC response | Real timeline and SLA |
@@ -124,7 +124,6 @@ Made-up values so the mockups look finished. Confirm or replace each one with Fo
 - Product photos for each tag family, and project photos, to replace the stock images and video.
 - Updated specs and any products added since 2021; datasheet PDFs and the catalogue PDF for the download buttons.
 - Certifications, if they want them shown.
-- Review of the Privacy Policy and Terms of Use text.
 
 ## Stock media sources (Pexels licence, free for commercial use)
 Video: 3324160, 4477603, 6079421.
